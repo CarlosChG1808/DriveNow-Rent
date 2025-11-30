@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>DriveNow - Rent</title>
+  </head>
+  <body class="bg-gray-50">
+    
+    <header class="bg-white shadow-md">
+        <div class="flex flex-col md:flex-row items-center justify-between px-6 md:px-12 lg:px-20 py-4 md:py-6 gap-4">
+
+          <div class="flex items-center">
+                <h1 class="text-3xl md:text-4xl font-bold text-orange-600">Drive<span class="text-gray-900">Now</span></h1>
+            </div>
+            
+            <nav class="grid grid-cols-3 gap-4 md:gap-6 items-center">
+                <a href="#quienes-somos" class="text-base md:text-lg font-medium text-gray-700 hover:text-orange-600 transition-colors text-center">¿Quiénes Somos?</a>
+                <a href="#contactanos" class="text-base md:text-lg font-medium text-gray-700 hover:text-orange-600 transition-colors text-center">Contáctanos</a>
+                <a href="#clientes" class="text-base md:text-lg font-medium text-gray-700 hover:text-orange-600 transition-colors text-center">Nuestros Clientes</a>
+            </nav>
+            
+            <a href="#reservar" class="bg-orange-600 text-white text-base md:text-lg font-semibold px-8 md:px-10 py-3 rounded-full hover:bg-orange-700 transition-colors shadow-lg">
+                Reservar Ahora
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="w-11/12 max-w-7xl mx-auto my-8 md:my-12">
+            <div class="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-0 items-center relative">
+                
+                <div class="relative bg-gradient-to-r from-orange-600 to-orange-500 rounded-3xl overflow-hidden px-8 md:px-12 pt-16 md:pt-20 pb-20 md:pb-24">
+                    <!--LOS EMOJIS LO COPIE DESDE GOOGLE PARA QUE LA PAGINA SE VEA MAS ATRACTIVA A LA VISTA-->
+                    <div class="absolute top-0 left-0 bg-gray-900 text-white rounded-tr-3xl rounded-bl-3xl px-6 md:px-8 py-3 md:py-4 text-sm md:text-base font-bold shadow-xl z-10">
+                        🎉 -30% ESTA SEMANA
+                    </div>
+                    
+                    <div class="text-white mt-8 md:mt-12">
+                        <p class="text-sm md:text-base opacity-95 mb-2 font-medium">Tu próxima aventura empieza aquí</p>
+                        <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 leading-tight">
+                            Alquila el Auto<br>de tus Sueños
+                        </h2>
+                        
+                        <div class="flex flex-col sm:flex-row gap-3 md:gap-4">
+                            <div class="flex items-center gap-3 bg-white/20 backdrop-blur-sm rounded-full px-5 md:px-6 py-3 text-sm md:text-base whitespace-nowrap">
+                                <svg class="w-5 h-5 md:w-6 md:h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
+                                </svg>
+                                <span class="font-semibold">Más de 5000 clientes</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-white/20 backdrop-blur-sm rounded-full px-5 md:px-6 py-3 text-sm md:text-base whitespace-nowrap">
+                                <svg class="w-5 h-5 md:w-6 md:h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="font-semibold">Entrega a domicilio</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hidden lg:flex justify-start items-center -ml-20 z-10">
+                    <div class="relative">
+                        <div class="bg-white rounded-3xl overflow-hidden shadow-2xl p-8">
+                          <!-- ESTA IMAGEN CARGA DESDE UN LINK QUE BUSQUE EN GOOGLE-->
+                            <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=600" alt="Auto de lujo" class="w-[480px] h-auto object-contain"> 
+                        </div>
+                        <div class="absolute -bottom-6 -left-12 bg-white rounded-2xl p-6 shadow-xl">
+                            <p class="text-sm text-gray-600 mb-1">Desde</p>
+                            <p class="text-3xl font-bold text-orange-600">S/ 99<span class="text-lg text-gray-500">/día</span></p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+
+        <nav class="bg-orange-600 text-white flex items-center justify-center gap-4 md:gap-8 lg:gap-12 px-6 py-5 md:py-6 text-sm md:text-base lg:text-lg overflow-x-auto shadow-lg">
+            <a href="#pickup" class="bg-gray-900 px-6 md:px-8 py-2.5 rounded-full hover:bg-gray-800 transition-colors whitespace-nowrap font-semibold flex-shrink-0">
+                Pickup
+            </a>
+            <a href="#camioneta" class="hover:text-gray-200 transition-colors whitespace-nowrap font-medium flex-shrink-0">
+                Camioneta
+            </a>
+            <a href="#sedan" class="hover:text-gray-200 transition-colors whitespace-nowrap font-medium flex-shrink-0">
+                Sedán
+            </a>
+            <a href="#hatchback" class="hover:text-gray-200 transition-colors whitespace-nowrap font-medium flex-shrink-0">
+                Hatchback
+            </a>
+        </nav>
+
+
+        <section class="px-6 md:px-12 lg:px-20 py-8 mt-8">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-2">Nuestros Vehículos</h2>
+            <p class="text-base md:text-lg text-gray-600">Elige el auto perfecto para tu aventura</p>
+        </section>
+
+        <section class="px-6 md:px-12 lg:px-20 py-4 mb-16">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+                
+                <article class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all border border-gray-100 group">
+                    <div class="relative overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100 p-6">
+                        <img src="./images/chevrolet-silverado.png" 
+                             alt="Chevrolet Silverado" 
+                             class="w-full h-48 object-contain transform group-hover:scale-110 transition-transform duration-300">
+                        <div class="absolute top-4 right-4 bg-red-600 text-white px-3 py-1.5 rounded-full text-xs font-bold">
+                            -20%
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-semibold text-gray-500 uppercase tracking-wide">Pickup</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Chevrolet Silverado</h3>
+                        <p class="text-sm text-gray-600 mb-1">2024 • Automático</p>
+                        <p class="text-xs text-gray-500 mb-4">Capacidad: 5 pasajeros</p>
+                        <div class="flex items-center justify-between border-t border-gray-200 pt-4">
+                            <div>
+                                <p class="text-sm text-gray-500">Desde</p>
+                                <p class="text-2xl font-bold text-orange-600">S/ 180<span class="text-sm text-gray-500">/día</span></p>
+                            </div>
+                            <button class="bg-orange-600 text-white px-5 py-2.5 rounded-full hover:bg-orange-700 transition-colors font-semibold text-sm shadow-md">
+                                Reservar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all border border-gray-100 group">
+                    <div class="relative overflow-hidden bg-gradient-to-br from-blue-50 to-blue-100 p-6">
+                        <img src="./images/Toyota_RAV4.png" 
+                             alt="Toyota RAV4" 
+                             class="w-full h-48 object-contain transform group-hover:scale-110 transition-transform duration-300">
+
+                        <div class="absolute top-4 right-4 bg-orange-600 text-white px-3 py-1.5 rounded-full text-xs font-bold">
+                            ⭐ Popular
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-semibold text-gray-500 uppercase tracking-wide">Camioneta</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Toyota RAV4</h3>
+                        <p class="text-sm text-gray-600 mb-1">2023 • Automático</p>
+                        <p class="text-xs text-gray-500 mb-4">Capacidad: 5 pasajeros</p>
+                        <div class="flex items-center justify-between border-t border-gray-200 pt-4">
+                            <div>
+                                <p class="text-sm text-gray-500">Desde</p>
+                                <p class="text-2xl font-bold text-orange-600">S/ 150<span class="text-sm text-gray-500">/día</span></p>
+                            </div>
+                            <button class="bg-orange-600 text-white px-5 py-2.5 rounded-full hover:bg-orange-700 transition-colors font-semibold text-sm shadow-md">
+                                Reservar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                
+                <article class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all border border-gray-100 group">
+                    <div class="relative overflow-hidden bg-gradient-to-br from-gray-50 to-gray-100 p-6">
+                        <img src="./images/Honda_Accord.png" 
+                             alt="Honda Accord" 
+                             class="w-full h-48 object-contain transform group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-semibold text-gray-500 uppercase tracking-wide">Sedán</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Honda Accord</h3>
+                        <p class="text-sm text-gray-600 mb-1">2024 • Automático</p>
+                        <p class="text-xs text-gray-500 mb-4">Capacidad: 5 pasajeros</p>
+                        <div class="flex items-center justify-between border-t border-gray-200 pt-4">
+                            <div>
+                                <p class="text-sm text-gray-500">Desde</p>
+                                <p class="text-2xl font-bold text-orange-600">S/ 120<span class="text-sm text-gray-500">/día</span></p>
+                            </div>
+                            <button class="bg-orange-600 text-white px-5 py-2.5 rounded-full hover:bg-orange-700 transition-colors font-semibold text-sm shadow-md">
+                                Reservar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+               
+                <article class="bg-white rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-all border border-gray-100 group">
+                    <div class="relative overflow-hidden bg-gradient-to-br from-red-50 to-red-100 p-6">
+                        <img src="./images/Mazda_3.png" 
+                             alt="Mazda 3 Hatchback" 
+                             class="w-full h-48 object-contain transform group-hover:scale-110 transition-transform duration-300">
+
+                        <div class="absolute top-4 right-4 bg-green-600 text-white px-3 py-1.5 rounded-full text-xs font-bold">
+                            ✨ Nuevo
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs font-semibold text-gray-500 uppercase tracking-wide">Hatchback</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Mazda 3</h3>
+                        <p class="text-sm text-gray-600 mb-1">2024 • Automático</p>
+                        <p class="text-xs text-gray-500 mb-4">Capacidad: 5 pasajeros</p>
+                        <div class="flex items-center justify-between border-t border-gray-200 pt-4">
+                            <div>
+                                <p class="text-sm text-gray-500">Desde</p>
+                                <p class="text-2xl font-bold text-orange-600">S/ 99<span class="text-sm text-gray-500">/día</span></p>
+                            </div>
+                            <button class="bg-orange-600 text-white px-5 py-2.5 rounded-full hover:bg-orange-700 transition-colors font-semibold text-sm shadow-md">
+                                Reservar
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="bg-gray-100 py-16 md:py-20">
+            <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-20">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-4">¿Por qué elegir DriveNow?</h2>
+                <p class="text-base md:text-lg text-gray-600 text-center mb-12">La mejor experiencia de alquiler de autos</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
+                    
+                    <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Mejores Precios</h3>
+                        <p class="text-gray-600">Tarifas competitivas y sin costos ocultos. Transparencia total en cada alquiler.</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Seguro Incluido</h3>
+                        <p class="text-gray-600">Todos nuestros vehículos incluyen seguro completo para tu tranquilidad.</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Disponibilidad 24/7</h3>
+                        <p class="text-gray-600">Reserva y recoge tu auto en cualquier momento. Estamos siempre disponibles.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2">Drive<span class="text-orange-600">Now</span></h2>
+            <p class="text-gray-400 mb-4">Tu mejor opción en alquiler de vehículos</p>
+            <p class="text-sm text-gray-500">© 2024 DriveNow. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
